@@ -1,0 +1,36 @@
+# Datasets & Intermediate Caches
+dataset/*
+!dataset/.gitkeep
+data_packs/
+artifacts/
+models/
+*.parquet
+*.jsonl
+*.jsonl.gz
+*.csv
+*.csv.gz
+*.npz
+*.npy
+!checkpoints/*_norm.npz
+
+# Environments, Wheels, & Temp Files
+.venv/
+venv/
+env/
+wheels/
+*.whl
+.tmp/
+tmp/
+*.partial
+
+# Python / Numba / OS Caches
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
