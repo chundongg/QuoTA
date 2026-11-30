@@ -97,6 +97,8 @@ python evaluate.py --data_dir data_packs/movies --split test --checkpoints "chec
 | `evaluate.py` | **规划器验证脚本** | 加载锁定 `.pt` 权重验证 SHA-256 完整性、评测 `Recall@200` / `NDCG@200`、配对 Bootstrap 置信区间及 CPU 延迟 |
 | `checkpoints/` | **锁定模型权重** | 论文盲测锁定的 Movies & TV 与 Books 三随机种子 `QuoTA` 权重（共约 `750 KB`）及特征归一化参数 |
 
+![图 3：双数据集 S9 一次性盲测集配对 95% 置信区间森林图](figures/Fig3_Blind_Test_Forest_CI.png)
+
 ### 3. 快速上手与复现
 
 1. **免数据集一键自检（克隆仓库后立即可跑，耗时约 5 秒）**：
