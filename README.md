@@ -13,11 +13,7 @@
 
 </div>
 
----
 
-<p align="center">
-  <img src="figures/Fig1_QuoTA_Architecture.png" width="94%" alt="QuoTA Architecture"/>
-</p>
 
 ---
 
