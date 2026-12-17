@@ -1,7 +1,7 @@
 """Evaluation & Checkpoint Verification Script for QuoTA.
 
 Supports three execution modes:
-  1. Out-of-the-box verification of all 6 locked Movies & TV and Books checkpoints:
+  1. Out-of-the-box verification of all 9 locked Movies & TV, Books, and Yelp checkpoints:
        python evaluate.py --verify_checkpoints
   2. Reproduce exact paper metrics on real precomputed dev / valid / test caches:
        python evaluate.py --exp2_root "D:/研究生/情绪增强推荐系统/exp2" --dataset both --split dev
@@ -101,7 +101,7 @@ def verify_locked_checkpoints() -> None:
         qps = (256 * b_iters) / max(time.perf_counter() - t1, 1e-9)
 
     print(f'  Parameters: {n_params:,} | Single-Query CPU Latency: {ms_per_req:.2f} ms/req | Batch-256 Throughput: {qps:,.0f} QPS')
-    print('=== All 6 Locked QuoTA Checkpoints Verified Successfully! ===')
+    print(f'=== All {len(manifest)} Locked QuoTA Checkpoints Verified Successfully! ===')
 
 
 def evaluate_exp2_benchmark(exp2_root: Path, dataset: str = 'both', split: str = 'dev') -> None:
