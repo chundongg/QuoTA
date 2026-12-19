@@ -115,22 +115,8 @@ python evaluate.py --data_dir data_packs/movies --split test --checkpoints "chec
 
 ---
 
-### 5. Citation
 
-If you find `QuoTA` useful in your research, please consider citing:
-
-```bibtex
-@article{quota2026,
-  title   = {Pre-Retrieval Quota Allocation for Multi-Stage Recommendation via Differentiable Union-Coverage Learning},
-  author  = {Anonymous Authors},
-  journal = {Submitted to Knowledge-Based Systems},
-  year    = {2026}
-}
-```
-
----
-
-### 6. License
+### 5. License
 
 This repository is released under the [MIT License](LICENSE).
 
@@ -235,21 +221,7 @@ python evaluate.py --data_dir data_packs/movies --split test --checkpoints "chec
 
 ---
 
-### 5. 引用
 
-如果本项目对您的研究有所帮助，欢迎引用：
-
-```bibtex
-@article{quota2026,
-  title   = {Pre-Retrieval Quota Allocation for Multi-Stage Recommendation via Differentiable Union-Coverage Learning},
-  author  = {Anonymous Authors},
-  journal = {Submitted to Knowledge-Based Systems},
-  year    = {2026}
-}
-```
-
----
-
-### 6. 开源协议
+### 5. 开源协议
 
 本仓库基于 [MIT License](LICENSE) 开源。
